@@ -43,3 +43,22 @@
 - **阅读全文**：打开 `2_追忆庞亚娟_网页全文.docx`
 - **浏览原始页面**：用浏览器打开 `3_追忆庞亚娟_网页存档.html`
 - **查看截图**：从 `1_分段截图PNG/追忆庞亚娟_001.png` 开始按序号浏览
+
+## 下载整个存档（ZIP）
+
+1. 打开仓库主页：<https://github.com/KribbsRenaker/PangYaJuan>
+2. 点击右上角绿色的 **Code** 按钮
+3. 选择 **Download ZIP**
+4. 解压后即可按上方「目录内容」查看，压缩包约 133 MB
+
+也可以直接点击下载当前分支：
+
+<https://github.com/KribbsRenaker/PangYaJuan/archive/refs/heads/main.zip>
+
+命令行方式（需已安装 Git）：
+
+```bash
+git clone https://github.com/KribbsRenaker/PangYaJuan.git
+```
+
+> 提示：Download ZIP 得到的是文件快照，不含 Git 提交历史；文件较大，下载和解压可能需要一些时间；解压工具需支持 UTF-8 中文文件名，以免中文名乱码。
